@@ -1,0 +1,31 @@
+# Dépendances
+node_modules/
+npm-debug.log*
+
+# Fichiers compilés
+dist/
+*.js
+*.js.map
+*.d.ts
+
+# Fichiers de configuration d'environnement
+.env
+.env.local
+
+# Logs
+logs
+*.log
+
+# Cache
+.cache/
+.eslintcache
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
